@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.weather-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+    transition: all 0.3s ease;
+}
+
+.weather-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.weather-container p {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.weather-container .temperature {
+    font-size: 3rem;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.weather-container .condition {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #888;
+}
+
+.icon {
+    margin-top: 20px;
+}
+
+.icon img {
+    width: 50px;
+    height: 50px;
+}
+
+/* Style for input box */
+.city-input-container {
+    margin-bottom: 20px;
+}
+
+.city-input-container input {
+    padding: 10px;
+    width: 250px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.city-input-container button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin-top: 10px;
+    background-color: #4ab3dc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.city-input-container button:hover {
+    background-color: #41a6cd;
+}
+
+/* Weather icon styles */
+.weather-container.sunny {
+    background: url('https://www.example.com/sunny.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.weather-container.rainy {
+    background: url('https://www.example.com/rainy.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.weather-container.cloudy {
+    background: url('https://www.example.com/cloudy.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+video#weatherIcon {
+    display: block;
+    height: 76px;
+    width: 236px;
+}

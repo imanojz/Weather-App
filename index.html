@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>Weather Display</title>
+	
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="city-input-container">
+        <input type="text" id="cityName" placeholder="Enter city name" />
+        <button class="btn">Get Weather</button>
+    </div>
+
+    <div class="weather-container" id="weatherContainer">
+        <h1>Weather Now</h1>
+        <p class="temperature">--&deg;C</p>
+        <p class="condition">--</p>
+        <div class="icon">
+             <video id="weatherIcon" autoplay loop muted>
+                <source src="assets/Wheather_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
